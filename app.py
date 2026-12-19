@@ -58,7 +58,7 @@ st.markdown("---")
 def cargar_datos():
     try:
         # Cargamos el archivo completo
-        df = pd.read_excel("Cinemometros-2025.xlsx")
+        df = pd.read_excel("Cinemometros-2026.xlsx")
         
         # Buscamos la fila donde realmente empiezan los datos
         # Buscamos la palabra 'MARCA' en las primeras 20 filas
